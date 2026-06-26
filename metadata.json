@@ -1,0 +1,6 @@
+{
+  "name": "Soikot AI Studio",
+  "description": "প্রিমিয়াম এআই ভিডিও সার্ভিস ল্যান্ডিং পেইজ এবং অ্যাডমিন প্যানেল। Premium AI Video Service Landing Page & Secure Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
